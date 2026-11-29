@@ -148,8 +148,13 @@
       "date": "2026-11-29",
       "image": "/assets/slow-woocommerce-admin-cover.webp",
       "imagePrompt": "content/image-prompts/slow-woocommerce-admin.txt",
-      "verificationStatus": "pending",
-      "todoistDeleted": false
+      "verificationStatus": "verified",
+      "todoistDeleted": true,
+      "verifiedAt": "2026-11-29T07:27:53.609949+00:00",
+      "todoistDeletionStatus": "deleted",
+      "todoistDeletedAt": "2026-11-29T07:27:53.610295+00:00",
+      "publicationCommit": "2c9698edac5abb09abe60a3f0f815bb5004fc1f2",
+      "verificationNotes": "Article, generated WebP cover at both sizes, home, article index and sitemap returned HTTPS 200 and matched source bytes. Static headings, unique IDs, anchors, internal links, canonical and JSON-LD checks passed. Browser desktop and 390px mobile QA passed: 15px mobile prose, no horizontal overflow, image loaded and TOC anchor functional. Exact task title/project/ID and zero children verified before scoped deletion. All-assignee project re-list returned 32 tasks, no more pages."
     }
   ]
 }
