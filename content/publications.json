@@ -140,6 +140,16 @@
       "todoistDeletionStatus": "deleted",
       "todoistDeletedAt": "2026-11-28T08:07:37.967527+00:00",
       "verificationNotes": "Article, original generated cover at both WebP sizes, home, article index and sitemap returned HTTPS 200 and matched source bytes. Static headings, IDs, anchors, links, metadata and JSON-LD passed. Existing responsive template retained; attempted IAB preview was unavailable, so visual mobile/desktop QA is not claimed. Exact task title, project, ID and zero children verified before scoped deletion. All-assignee project re-list returned 33 tasks, no more pages."
+    },
+    {
+      "taskId": "6hwpM9m2HWpg8qqX",
+      "title": "چرا پیشخوان ووکامرس کند می‌شود؟ دلایل رایج و مراحل عیب‌یابی",
+      "url": "https://hoosh-parsi.ir/article-slow-woocommerce-admin/",
+      "date": "2026-11-29",
+      "image": "/assets/slow-woocommerce-admin-cover.webp",
+      "imagePrompt": "content/image-prompts/slow-woocommerce-admin.txt",
+      "verificationStatus": "pending",
+      "todoistDeleted": false
     }
   ]
 }

@@ -33,3 +33,5 @@
 - assets/professional-website-features-cover.webp و نسخهٔ ۶۴۰ پیکسلی: تصویر مفهومی تازه با image_gen.imagegen، برای مقالهٔ ویژگی‌های سایت حرفه‌ای؛ تصویر پروژهٔ واقعی نیست.
 
 - assets/no-code-website-cover.webp و نسخهٔ ۶۴۰ پیکسلی: تصویر مفهومی تازه با image_gen.imagegen برای راهنمای ساخت سایت بدون کدنویسی؛ تصویر نرم‌افزار واقعی نیست.
+
+- assets/slow-woocommerce-admin-cover.webp و نسخهٔ ۶۴۰ پیکسلی: تصویر مفهومی تازه با image_gen.imagegen برای راهنمای کندی پیشخوان ووکامرس؛ تصویر فروشگاه واقعی نیست.
