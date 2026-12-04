@@ -35,3 +35,5 @@
 - assets/no-code-website-cover.webp و نسخهٔ ۶۴۰ پیکسلی: تصویر مفهومی تازه با image_gen.imagegen برای راهنمای ساخت سایت بدون کدنویسی؛ تصویر نرم‌افزار واقعی نیست.
 
 - assets/slow-woocommerce-admin-cover.webp و نسخهٔ ۶۴۰ پیکسلی: تصویر مفهومی تازه با image_gen.imagegen برای راهنمای کندی پیشخوان ووکامرس؛ تصویر فروشگاه واقعی نیست.
+
+- assets/blackpin-game-icon.webp و assets/blackpin-game-screen.webp: آیکون و اسکرین‌شات رسمی بازی بلک پین، دریافت‌شده از صفحهٔ کافه‌بازار https://cafebazaar.ir/app/com.aistudio.blackpin.xkmqzp در ۴ دسامبر ۲۰۲۶؛ تبدیل و بهینه‌سازی WebP برای نمایش نمونه‌کار با درخواست سازنده.
